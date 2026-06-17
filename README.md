@@ -1,5 +1,7 @@
 # Hi there, I'm Adham Ali 👋
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=AI+%2B+Software+Engineer;Researcher+%40+AUC+x+Microsoft;I+build+things+people+actually+use;Full+Stack+%2B+ML+%2B+Systems)](https://git.io/typing-svg)
+
 I'm a Computer Engineering student at **The American University in Cairo (AUC)** (Exp. Jun 2027) with a concentration in **Artificial Intelligence** and minors in **Business Administration & Math**.
 
 I like building things people actually use. That's what pulled me into software and full-stack development. But I also love understanding what's happening inside an AI model, and the most interesting problems to me are where both worlds meet. Currently researching **temporal reasoning in small language models** at AUC, sponsored by Microsoft.
@@ -57,8 +59,6 @@ I like building things people actually use. That's what pulled me into software 
 ---
 
 ## 📊 GitHub Stats
-
-![Adham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdhamALI68&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdhamALI68&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
 
